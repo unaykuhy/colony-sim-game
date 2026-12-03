@@ -1,0 +1,1 @@
+Get "https://api.github.com/users/unaykuhy": proxyconnect tcp: dial tcp 198.19.0.1:3128: socket: operation not permitted
